@@ -1,0 +1,6 @@
+# Request: ask sensor_node to reset its simulated sensor values.
+string reason   # Why the reset was requested (for logging)
+---
+# Response
+bool   success
+string message
